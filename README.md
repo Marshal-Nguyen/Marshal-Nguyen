@@ -130,33 +130,6 @@
 </div>
 
 ---
-
-## <img src="https://user-images.githubusercontent.com/74038190/216656989-bd8c1a98-7905-4a8e-bff0-7d35bb85e925.gif" width="50"> GitHub Analytics
-
-<div align="center">
-  
-  <!-- GitHub Stats Cards -->
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Marshal-Nguyen&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Marshal-Nguyen&layout=compact&langs_count=8&theme=react&hide_border=true&bg_color=0D1117" />
-  
-</div>
-
-<div align="center">
-  
-  <!-- GitHub Streak -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Marshal-Nguyen&theme=react&hide_border=true&stroke=0000&background=0D1117" />
-  
-</div>
-
-<div align="center">
-  
-  <!-- Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Marshal-Nguyen&bg_color=0d1117&color=3178c6&line=3178c6&point=ffffff&area=true&hide_border=true" />
-  
-</div>
-
----
-
 ## <img src="https://user-images.githubusercontent.com/74038190/216656965-39dc2b60-4b67-4df1-adea-bafd0264b6c4.gif" width="50"> Featured Projects
 
 <div align="center">
@@ -172,16 +145,6 @@
 
 <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284136-03988914-d899-44b4-b1d9-4eeccf656e44.gif" width="400">
-</div>
-
----
-
-## <img src="https://user-images.githubusercontent.com/74038190/216656992-4978c7a8-b8e6-4da1-8dc7-92a73fef9bb9.gif" width="50"> GitHub Trophies
-
-<div align="center">
-  
-  ![Trophies](https://github-profile-trophy.vercel.app/?username=Marshal-Nguyen&theme=onedark&no-frame=true&no-bg=false&margin-w=4&row=2&column=4)
-  
 </div>
 
 ---
