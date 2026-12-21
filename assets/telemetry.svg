@@ -1,0 +1,468 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="telemetry-title telemetry-desc">
+  <title id="telemetry-title">Live GitHub Telemetry — Marshal-Nguyen</title>
+  <desc id="telemetry-desc">Automated Cosmic Midnight telemetry readout displaying 2,030 contributions over 12 months, 23 original repositories, peak weekly cadence of 166, primary stack JS / TS / SWIFT, top 5 language energy spectrum, and a 53-week contribution pulse waveform.</desc>
+
+  <defs>
+    <!-- Deep Cosmic Space Canvas -->
+    <linearGradient id="space-canvas" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040714"/>
+      <stop offset="52%" stop-color="#060B1E"/>
+      <stop offset="100%" stop-color="#091026"/>
+    </linearGradient>
+
+    <!-- Hero Signature: Electric Violet -> Cyber Cyan -->
+    <linearGradient id="violet-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="48%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+
+    <!-- Primary Stack Headline (White -> Lavender -> Cyber Cyan) -->
+    <linearGradient id="cosmic-stack-ink" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="38%" stop-color="#C084FC"/>
+      <stop offset="76%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+
+    <!-- KPI Numerals: Pure Starlight White -> Ice Cyber Cyan -->
+    <linearGradient id="starlight-cyan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="58%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
+    </linearGradient>
+
+    <!-- Cyber Cyan Pulse Bar -->
+    <linearGradient id="cyan-pulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+
+    <!-- Nebula Indigo -> Electric Violet -->
+    <linearGradient id="indigo-violet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+
+    <!-- Translucent Cosmic Glass Card Fill -->
+    <linearGradient id="glass-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111A3D" stop-opacity="0.88"/>
+      <stop offset="52%" stop-color="#0D1530" stop-opacity="0.93"/>
+      <stop offset="100%" stop-color="#070C1F" stop-opacity="0.96"/>
+    </linearGradient>
+
+    <!-- Outer Card Specular Violet-Cyan Border -->
+    <linearGradient id="outer-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.46"/>
+      <stop offset="45%" stop-color="#6366F1" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.42"/>
+    </linearGradient>
+
+    <!-- Inner Module Glass Border -->
+    <linearGradient id="glass-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.36"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.16"/>
+    </linearGradient>
+
+    <!-- Top Specular Highlight Edge -->
+    <linearGradient id="top-specular" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#C084FC" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#F8FAFC" stop-opacity="0.65"/>
+      <stop offset="80%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Outer Holographic Shimmer Sweep -->
+    <linearGradient id="holo-sweep" x1="0%" y1="0%" x2="100%" y2="25%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="44%" stop-color="#A855F7" stop-opacity="0.06"/>
+      <stop offset="50%" stop-color="#F8FAFC" stop-opacity="0.09"/>
+      <stop offset="56%" stop-color="#38BDF8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Language Bar Specular Glint -->
+    <linearGradient id="bar-glint" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F8FAFC" stop-opacity="0.44"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Waveform Stroke (Electric Violet -> Nebula Indigo -> Cyber Cyan) -->
+    <linearGradient id="wave-stroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="28%" stop-color="#8B5CF6"/>
+      <stop offset="56%" stop-color="#38BDF8"/>
+      <stop offset="84%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+
+    <!-- Waveform Area Fill -->
+    <linearGradient id="wave-area" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#8B5CF6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#040714" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Waveform Scanning Highlight -->
+    <linearGradient id="scan-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.16"/>
+      <stop offset="78%" stop-color="#00E5FF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Waveform Panel Rim -->
+    <linearGradient id="wave-panel-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.26"/>
+    </linearGradient>
+
+    <!-- Subtle Cosmic Micro-Dot Grid Pattern -->
+    <pattern id="micro-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.75" fill="#818CF8" fill-opacity="0.11"/>
+    </pattern>
+
+    <!-- Soft Nebula Ambient Glow -->
+    <filter id="aurora-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+
+    <!-- Crisp Cyber Cyan / Violet Telemetry Glow -->
+    <filter id="cyan-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="card-clip">
+      <rect x="0.5" y="0.5" width="1199" height="259" rx="20"/>
+    </clipPath>
+
+    <clipPath id="lang-bar-clip">
+      <rect x="46" y="192" width="628" height="10" rx="5"/>
+    </clipPath>
+
+    <clipPath id="wave-box-clip">
+      <rect x="724" y="185" width="432" height="51" rx="4"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .font-display {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    .font-mono {
+      font-family: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .eyebrow {
+      font-family: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+    }
+    .kpi-label {
+      font-family: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+    }
+    .kpi-num {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .kpi-stack {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 23px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+    .kpi-sub {
+      font-family: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 9.8px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+    }
+    .hud-micro {
+      font-family: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 9.5px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+    }
+    .mono-legend {
+      font-family: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 9.8px;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+    }
+
+    @keyframes auroraDrift {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.18; }
+      50% { transform: translate(22px, 10px); opacity: 0.28; }
+    }
+    @keyframes auroraDriftRev {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.16; }
+      50% { transform: translate(-20px, -10px); opacity: 0.26; }
+    }
+    @keyframes starTwinkle {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 0.88; }
+    }
+    @keyframes holoSweep {
+      0% { transform: translateX(-380px) skewX(-22deg); }
+      32% { transform: translateX(1520px) skewX(-22deg); }
+      100% { transform: translateX(1520px) skewX(-22deg); }
+    }
+    @keyframes beaconBreathe {
+      0% { transform: scale(1); opacity: 0.72; }
+      70% { transform: scale(2.35); opacity: 0; }
+      100% { transform: scale(2.35); opacity: 0; }
+    }
+    @keyframes barShimmer {
+      0% { transform: translateX(-160px); }
+      45% { transform: translateX(740px); }
+      100% { transform: translateX(740px); }
+    }
+    @keyframes scanSweep {
+      0% { transform: translateX(-90px); opacity: 0; }
+      10% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateX(460px); opacity: 0; }
+    }
+
+    .orb-a { animation: auroraDrift 16s ease-in-out infinite; }
+    .orb-b { animation: auroraDriftRev 18s ease-in-out infinite; }
+    .star-a { animation: starTwinkle 6.2s ease-in-out infinite; }
+    .star-b { animation: starTwinkle 8.4s ease-in-out 2.1s infinite; }
+    .star-c { animation: starTwinkle 7.3s ease-in-out 4.3s infinite; }
+    .holo-sheen { animation: holoSweep 12s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    .beacon-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: beaconBreathe 3.6s ease-out infinite;
+    }
+    .bar-sheen { animation: barShimmer 8.5s ease-in-out infinite; }
+    .wave-scanner { animation: scanSweep 9.5s ease-in-out infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .smil-motion { display: none; }
+    }
+  </style>
+
+  <!-- Deep Cosmic Space Backing Card -->
+  <rect x="0.5" y="0.5" width="1199" height="259" rx="20" fill="url(#space-canvas)"/>
+
+  <!-- Clipped Cosmic Starfield, Nebula & Micro-Grid Layer -->
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="1200" height="260" fill="url(#micro-grid)"/>
+    <ellipse cx="180" cy="24" rx="300" ry="130" fill="#8B5CF6" filter="url(#aurora-blur)" class="orb-a"/>
+    <ellipse cx="1030" cy="228" rx="310" ry="135" fill="#38BDF8" filter="url(#aurora-blur)" class="orb-b"/>
+    <ellipse cx="600" cy="12" rx="260" ry="86" fill="#6366F1" opacity="0.16" filter="url(#aurora-blur)"/>
+    <circle cx="58" cy="24" r="0.9" fill="#F8FAFC" class="star-a"/>
+    <circle cx="142" cy="18" r="0.7" fill="#7DD3FC" class="star-b"/>
+    <circle cx="238" cy="38" r="1" fill="#C084FC" class="star-c"/>
+    <circle cx="310" cy="16" r="0.8" fill="#F8FAFC" class="star-a"/>
+    <circle cx="422" cy="32" r="0.75" fill="#38BDF8" class="star-b"/>
+    <circle cx="518" cy="19" r="1.1" fill="#F8FAFC" class="star-c"/>
+    <circle cx="612" cy="36" r="0.7" fill="#A5B4FC" class="star-a"/>
+    <circle cx="716" cy="22" r="0.95" fill="#7DD3FC" class="star-b"/>
+    <circle cx="824" cy="30" r="0.8" fill="#F8FAFC" class="star-c"/>
+    <circle cx="912" cy="15" r="0.85" fill="#C084FC" class="star-a"/>
+    <circle cx="988" cy="40" r="0.75" fill="#38BDF8" class="star-b"/>
+    <circle cx="1126" cy="44" r="0.9" fill="#F8FAFC" class="star-c"/>
+    <circle cx="18" cy="112" r="0.8" fill="#7DD3FC" class="star-b"/>
+    <circle cx="309" cy="151" r="0.85" fill="#C084FC" class="star-a"/>
+    <circle cx="599" cy="152" r="0.9" fill="#F8FAFC" class="star-c"/>
+    <circle cx="889" cy="150" r="0.8" fill="#38BDF8" class="star-b"/>
+    <circle cx="1184" cy="124" r="0.9" fill="#C084FC" class="star-a"/>
+    <circle cx="20" cy="212" r="0.75" fill="#F8FAFC" class="star-c"/>
+    <circle cx="700" cy="198" r="0.85" fill="#7DD3FC" class="star-a"/>
+    <circle cx="1182" cy="216" r="0.8" fill="#F8FAFC" class="star-b"/>
+    <circle cx="164" cy="251" r="0.7" fill="#A5B4FC" class="star-c"/>
+    <circle cx="486" cy="252" r="0.85" fill="#7DD3FC" class="star-a"/>
+    <circle cx="842" cy="251" r="0.75" fill="#C084FC" class="star-b"/>
+    <circle cx="1094" cy="252" r="0.8" fill="#F8FAFC" class="star-c"/>
+    <rect x="0" y="-40" width="240" height="340" fill="url(#holo-sweep)" class="holo-sheen"/>
+    <rect x="90" y="0.5" width="1020" height="1.2" fill="url(#top-specular)"/>
+  </g>
+
+  <!-- Outer Specular Cosmic Rim -->
+  <rect x="0.5" y="0.5" width="1199" height="259" rx="20" fill="none" stroke="url(#outer-rim)" stroke-width="1"/>
+
+  <!-- Precision HUD Registration Brackets -->
+  <g fill="none" stroke="url(#violet-cyan)" stroke-opacity="0.60" stroke-width="1.2" stroke-linecap="round">
+    <path d="M 14 25 L 14 14 L 25 14"/>
+    <path d="M 1175 14 L 1186 14 L 1186 25"/>
+    <path d="M 14 235 L 14 246 L 25 246"/>
+    <path d="M 1175 246 L 1186 246 L 1186 235"/>
+  </g>
+
+  <!-- Header Strip -->
+  <g>
+    <!-- 4-Point Cosmic Star Sparkle Emblem -->
+    <path d="M 35 22.5 C 35.6 27.2 36.8 28.4 41.5 29 C 36.8 29.6 35.6 30.8 35 35.5 C 34.4 30.8 33.2 29.6 28.5 29 C 33.2 28.4 34.4 27.2 35 22.5 Z" fill="url(#violet-cyan)" filter="url(#cyan-glow)"/>
+    <text x="48" y="33" class="eyebrow" fill="url(#violet-cyan)">LIVE TELEMETRY // GITHUB ENGINE</text>
+
+    <text x="1062" y="33" text-anchor="end" class="hud-micro" fill="#8596B8">UPDATED 2026-12-21 05:55 UTC</text>
+
+    <!-- Pulsing Cyber Cyan Synced Beacon Pill -->
+    <rect x="1076" y="18" width="96" height="22" rx="11" fill="#091128" stroke="#38BDF8" stroke-opacity="0.40" stroke-width="1"/>
+    <circle cx="1093" cy="29" r="3.2" fill="#00E5FF" class="beacon-ring"/>
+    <circle cx="1093" cy="29" r="3.2" fill="#00E5FF" filter="url(#cyan-glow)"/>
+    <text x="1105" y="32.5" class="hud-micro" fill="#38BDF8" font-weight="600">SYNCED</text>
+  </g>
+
+  <!-- KPI Row: 4 Translucent Cosmic Glass Readout Modules -->
+  <!-- KPI 01: Contributions (12M) -->
+  <g>
+    <rect x="28" y="52" width="274" height="94" rx="14" fill="url(#glass-fill)" stroke="url(#glass-rim)" stroke-width="1"/>
+    <rect x="46" y="52.5" width="44" height="2" rx="1" fill="url(#violet-cyan)"/>
+    <!-- Pulse / Activity Icon -->
+    <path d="M 46 70 L 49.5 70 L 51.5 65.5 L 54.5 74.5 L 56.5 70 L 60 70" fill="none" stroke="#C084FC" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="66" y="73" class="kpi-label" fill="#A5B4FC">CONTRIBUTIONS (12M)</text>
+    <text x="286" y="73" text-anchor="end" class="hud-micro" fill="#6B7FA6">01</text>
+    <text x="46" y="113" class="kpi-num" fill="url(#starlight-cyan)">2,030</text>
+    <text x="46" y="134" class="kpi-sub" fill="#94A3B8">AVG 38/WK · ROLLING 365D</text>
+  </g>
+
+  <!-- KPI 02: Original Repos -->
+  <g>
+    <rect x="318" y="52" width="274" height="94" rx="14" fill="url(#glass-fill)" stroke="url(#glass-rim)" stroke-width="1"/>
+    <rect x="336" y="52.5" width="44" height="2" rx="1" fill="url(#cyan-pulse)"/>
+    <!-- Isometric Cube Icon -->
+    <g fill="none" stroke="#38BDF8" stroke-width="1.25" stroke-linejoin="round">
+      <path d="M 342 64.5 L 347.5 67.3 L 347.5 73.2 L 342 76 L 336.5 73.2 L 336.5 67.3 Z"/>
+      <path d="M 336.5 67.3 L 342 70.2 L 347.5 67.3 M 342 70.2 L 342 76"/>
+    </g>
+    <text x="355" y="73" class="kpi-label" fill="#7DD3FC">ORIGINAL REPOS</text>
+    <text x="576" y="73" text-anchor="end" class="hud-micro" fill="#6B7FA6">02</text>
+    <text x="336" y="113" class="kpi-num" fill="url(#starlight-cyan)">23</text>
+    <text x="336" y="134" class="kpi-sub" fill="#94A3B8">15 PUBLIC · 8 PRIVATE</text>
+  </g>
+
+  <!-- KPI 03: Peak Week -->
+  <g>
+    <rect x="608" y="52" width="274" height="94" rx="14" fill="url(#glass-fill)" stroke="url(#glass-rim)" stroke-width="1"/>
+    <rect x="626" y="52.5" width="44" height="2" rx="1" fill="url(#wave-stroke)"/>
+    <!-- Signal Peak Icon -->
+    <g fill="none" stroke="#00E5FF" stroke-width="1.3" stroke-linecap="round">
+      <line x1="627" y1="74" x2="627" y2="70"/>
+      <line x1="631" y1="74" x2="631" y2="67"/>
+      <line x1="635" y1="74" x2="635" y2="64"/>
+      <line x1="639" y1="74" x2="639" y2="68.5"/>
+    </g>
+    <text x="647" y="73" class="kpi-label" fill="#7DD3FC">PEAK WEEK</text>
+    <text x="866" y="73" text-anchor="end" class="hud-micro" fill="#6B7FA6">03</text>
+    <text x="626" y="113" class="kpi-num" fill="url(#starlight-cyan)">166</text>
+    <text x="626" y="134" class="kpi-sub" fill="#94A3B8">47/53 ACTIVE WKS · 12M</text>
+  </g>
+
+  <!-- KPI 04: Primary Stack -->
+  <g>
+    <rect x="898" y="52" width="274" height="94" rx="14" fill="url(#glass-fill)" stroke="url(#glass-rim)" stroke-width="1"/>
+    <rect x="916" y="52.5" width="44" height="2" rx="1" fill="url(#indigo-violet)"/>
+    <!-- Stacked Layers Icon -->
+    <g fill="none" stroke="#A855F7" stroke-width="1.25" stroke-linejoin="round">
+      <path d="M 922.5 64.5 L 928.5 67.5 L 922.5 70.5 L 916.5 67.5 Z"/>
+      <path d="M 916.5 71 L 922.5 74 L 928.5 71"/>
+    </g>
+    <text x="936" y="73" class="kpi-label" fill="#C4B5FD">PRIMARY STACK</text>
+    <text x="1156" y="73" text-anchor="end" class="hud-micro" fill="#6B7FA6">04</text>
+    <text x="916" y="112" class="kpi-stack" fill="url(#cosmic-stack-ink)">JS / TS / SWIFT</text>
+    <text x="916" y="134" class="kpi-sub" fill="#94A3B8">64.4% CORE CODE SHARE</text>
+  </g>
+
+  <!-- Bottom Left Panel: Language Energy Spectrum -->
+  <g>
+    <rect x="28" y="160" width="664" height="84" rx="14" fill="url(#glass-fill)" stroke="url(#glass-rim)" stroke-width="1"/>
+    <text x="46" y="180" class="kpi-label" fill="#C4B5FD">LANGUAGE ENERGY SPECTRUM</text>
+    <text x="674" y="180" text-anchor="end" class="hud-micro" fill="#7D8EB0">TOP 5 · OWN NON-FORK REPOS</text>
+
+    <!-- Energy Bar Track -->
+    <rect x="46" y="192" width="628" height="10" rx="5" fill="#050918"/>
+
+    <!-- Segmented Glowing Bar -->
+    <g clip-path="url(#lang-bar-clip)">
+      <rect x="46.00" y="192" width="183.93" height="10" fill="#38BDF8"/>
+      <rect x="229.93" y="192" width="177.12" height="10" fill="#A855F7"/>
+      <rect x="407.06" y="192" width="156.70" height="10" fill="#6366F1"/>
+      <rect x="563.76" y="192" width="63.82" height="10" fill="#22D3EE"/>
+      <rect x="627.58" y="192" width="33.16" height="10" fill="#C084FC"/>
+      <rect x="660.75" y="192" width="13.25" height="10" fill="#1E293B"/>
+      <rect x="229.18" y="192" width="1.5" height="10" fill="#040714"/>
+      <rect x="406.31" y="192" width="1.5" height="10" fill="#040714"/>
+      <rect x="563.01" y="192" width="1.5" height="10" fill="#040714"/>
+      <rect x="626.83" y="192" width="1.5" height="10" fill="#040714"/>
+      <rect x="660.00" y="192" width="1.5" height="10" fill="#040714"/>
+      <rect x="46" y="192" width="140" height="10" fill="url(#bar-glint)" class="bar-sheen"/>
+    </g>
+    <rect x="46" y="192" width="628" height="10" rx="5" fill="none" stroke="#A855F7" stroke-opacity="0.22" stroke-width="0.8"/>
+
+    <!-- Clean Inline Legend (5 Even Slots) -->
+    <g transform="translate(46.0, 216)">
+      <rect x="0" y="0" width="7" height="7" rx="2" fill="#38BDF8"/>
+      <text x="12" y="7" class="mono-legend" fill="#F8FAFC">JavaScript<tspan dx="4" fill="#94A3B8">29.3%</tspan></text>
+    </g>
+    <g transform="translate(200.6, 216)">
+      <rect x="0" y="0" width="7" height="7" rx="2" fill="#A855F7"/>
+      <text x="12" y="7" class="mono-legend" fill="#F8FAFC">HTML<tspan dx="4" fill="#94A3B8">28.2%</tspan></text>
+    </g>
+    <g transform="translate(317.9, 216)">
+      <rect x="0" y="0" width="7" height="7" rx="2" fill="#6366F1"/>
+      <text x="12" y="7" class="mono-legend" fill="#F8FAFC">TypeScript<tspan dx="4" fill="#94A3B8">25.0%</tspan></text>
+    </g>
+    <g transform="translate(472.5, 216)">
+      <rect x="0" y="0" width="7" height="7" rx="2" fill="#22D3EE"/>
+      <text x="12" y="7" class="mono-legend" fill="#F8FAFC">Swift<tspan dx="4" fill="#94A3B8">10.2%</tspan></text>
+    </g>
+    <g transform="translate(596.0, 216)">
+      <rect x="0" y="0" width="7" height="7" rx="2" fill="#C084FC"/>
+      <text x="12" y="7" class="mono-legend" fill="#F8FAFC">Python<tspan dx="4" fill="#94A3B8">5.3%</tspan></text>
+    </g>
+  </g>
+
+  <!-- Bottom Right Panel: 53-Week Contribution Pulse Waveform -->
+  <g>
+    <rect x="708" y="160" width="464" height="84" rx="14" fill="#060B1E" stroke="url(#wave-panel-rim)" stroke-width="1"/>
+    <text x="724" y="178" class="kpi-label" fill="#38BDF8">ACTIVITY PULSE // 53W SIGNAL</text>
+    <text x="1156" y="178" text-anchor="end" class="hud-micro" fill="#A5B4FC">PEAK 166/WK</text>
+
+    <!-- Subtle Reference Grid -->
+    <line x1="724" y1="194" x2="1156" y2="194" stroke="#818CF8" stroke-opacity="0.14" stroke-dasharray="2 4"/>
+    <line x1="724" y1="214" x2="1156" y2="214" stroke="#818CF8" stroke-opacity="0.14" stroke-dasharray="2 4"/>
+    <line x1="724" y1="234" x2="1156" y2="234" stroke="#38BDF8" stroke-opacity="0.26" stroke-width="0.9"/>
+
+    <!-- Peak Drop Line -->
+    <line x1="906.77" y1="189.00" x2="906.77" y2="234" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="2 2"/>
+
+    <!-- Waveform Area + Animated Scan Highlight -->
+    <g clip-path="url(#wave-box-clip)">
+      <path d="M 724.00 232.71 C 726.77 233.04, 729.54 233.62, 732.31 233.70 C 735.08 233.79, 737.85 233.79, 740.62 233.79 C 743.38 233.79, 746.15 233.21, 748.92 232.95 C 751.69 232.69, 754.46 232.45, 757.23 232.23 C 760.00 232.01, 762.77 232.00, 765.54 231.63 C 768.31 231.26, 771.08 230.01, 773.85 230.01 C 776.62 230.01, 779.38 231.31, 782.15 231.86 C 784.92 232.42, 787.69 233.32, 790.46 233.32 C 793.23 233.32, 796.00 232.42, 798.77 231.86 C 801.54 231.31, 804.31 230.01, 807.08 230.01 C 809.85 230.01, 812.62 231.40, 815.38 231.40 C 818.15 231.40, 820.92 231.18, 823.69 231.14 C 826.46 231.09, 829.23 231.13, 832.00 230.69 C 834.77 230.25, 837.54 225.75, 840.31 224.00 C 843.08 222.24, 845.85 222.94, 848.62 220.15 C 851.38 217.36, 854.15 207.23, 856.92 207.23 C 859.69 207.23, 862.46 214.44, 865.23 214.44 C 868.00 214.44, 870.77 212.81, 873.54 211.77 C 876.31 210.74, 879.08 208.22, 881.85 208.22 C 884.62 208.22, 887.38 220.58, 890.15 220.58 C 892.92 220.58, 895.69 208.48, 898.46 203.22 C 901.23 197.95, 904.00 189.00, 906.77 189.00 C 909.54 189.00, 912.31 207.07, 915.08 211.60 C 917.85 216.14, 920.62 216.21, 923.38 216.21 C 926.15 216.21, 928.92 202.96, 931.69 202.96 C 934.46 202.96, 937.23 202.96, 940.00 204.40 C 942.77 205.85, 945.54 218.11, 948.31 221.81 C 951.08 225.52, 953.85 226.62, 956.62 226.62 C 959.38 226.62, 962.15 219.13, 964.92 219.13 C 967.69 219.13, 970.46 219.13, 973.23 220.49 C 976.00 221.85, 978.77 227.90, 981.54 227.90 C 984.31 227.90, 987.08 221.58, 989.85 221.58 C 992.62 221.58, 995.38 226.80, 998.15 228.20 C 1000.92 229.61, 1003.69 229.21, 1006.46 230.01 C 1009.23 230.80, 1012.00 232.39, 1014.77 232.97 C 1017.54 233.55, 1020.31 233.42, 1023.08 233.57 C 1025.85 233.72, 1028.62 233.88, 1031.38 233.88 C 1034.15 233.88, 1036.92 233.88, 1039.69 232.77 C 1042.46 231.67, 1045.23 229.31, 1048.00 227.26 C 1050.77 225.20, 1053.54 221.88, 1056.31 220.42 C 1059.08 218.96, 1061.85 218.63, 1064.62 218.51 C 1067.38 218.38, 1070.15 218.47, 1072.92 218.26 C 1075.69 218.04, 1078.46 214.65, 1081.23 214.65 C 1084.00 214.65, 1086.77 219.56, 1089.54 219.56 C 1092.31 219.56, 1095.08 213.60, 1097.85 213.60 C 1100.62 213.60, 1103.38 213.89, 1106.15 213.89 C 1108.92 213.89, 1111.69 212.29, 1114.46 212.07 C 1117.23 211.85, 1120.00 212.03, 1122.77 211.51 C 1125.54 210.99, 1128.31 206.46, 1131.08 206.46 C 1133.85 206.46, 1136.62 216.22, 1139.38 217.24 C 1142.15 218.25, 1144.92 217.66, 1147.69 218.67 C 1150.46 219.69, 1153.23 225.85, 1156.00 229.43 L 1156.00 234.00 L 724.00 234.00 Z" fill="url(#wave-area)"/>
+      <rect x="724" y="185" width="84" height="51" fill="url(#scan-grad)" class="wave-scanner"/>
+    </g>
+
+    <!-- Glowing Contribution Curve -->
+    <path d="M 724.00 232.71 C 726.77 233.04, 729.54 233.62, 732.31 233.70 C 735.08 233.79, 737.85 233.79, 740.62 233.79 C 743.38 233.79, 746.15 233.21, 748.92 232.95 C 751.69 232.69, 754.46 232.45, 757.23 232.23 C 760.00 232.01, 762.77 232.00, 765.54 231.63 C 768.31 231.26, 771.08 230.01, 773.85 230.01 C 776.62 230.01, 779.38 231.31, 782.15 231.86 C 784.92 232.42, 787.69 233.32, 790.46 233.32 C 793.23 233.32, 796.00 232.42, 798.77 231.86 C 801.54 231.31, 804.31 230.01, 807.08 230.01 C 809.85 230.01, 812.62 231.40, 815.38 231.40 C 818.15 231.40, 820.92 231.18, 823.69 231.14 C 826.46 231.09, 829.23 231.13, 832.00 230.69 C 834.77 230.25, 837.54 225.75, 840.31 224.00 C 843.08 222.24, 845.85 222.94, 848.62 220.15 C 851.38 217.36, 854.15 207.23, 856.92 207.23 C 859.69 207.23, 862.46 214.44, 865.23 214.44 C 868.00 214.44, 870.77 212.81, 873.54 211.77 C 876.31 210.74, 879.08 208.22, 881.85 208.22 C 884.62 208.22, 887.38 220.58, 890.15 220.58 C 892.92 220.58, 895.69 208.48, 898.46 203.22 C 901.23 197.95, 904.00 189.00, 906.77 189.00 C 909.54 189.00, 912.31 207.07, 915.08 211.60 C 917.85 216.14, 920.62 216.21, 923.38 216.21 C 926.15 216.21, 928.92 202.96, 931.69 202.96 C 934.46 202.96, 937.23 202.96, 940.00 204.40 C 942.77 205.85, 945.54 218.11, 948.31 221.81 C 951.08 225.52, 953.85 226.62, 956.62 226.62 C 959.38 226.62, 962.15 219.13, 964.92 219.13 C 967.69 219.13, 970.46 219.13, 973.23 220.49 C 976.00 221.85, 978.77 227.90, 981.54 227.90 C 984.31 227.90, 987.08 221.58, 989.85 221.58 C 992.62 221.58, 995.38 226.80, 998.15 228.20 C 1000.92 229.61, 1003.69 229.21, 1006.46 230.01 C 1009.23 230.80, 1012.00 232.39, 1014.77 232.97 C 1017.54 233.55, 1020.31 233.42, 1023.08 233.57 C 1025.85 233.72, 1028.62 233.88, 1031.38 233.88 C 1034.15 233.88, 1036.92 233.88, 1039.69 232.77 C 1042.46 231.67, 1045.23 229.31, 1048.00 227.26 C 1050.77 225.20, 1053.54 221.88, 1056.31 220.42 C 1059.08 218.96, 1061.85 218.63, 1064.62 218.51 C 1067.38 218.38, 1070.15 218.47, 1072.92 218.26 C 1075.69 218.04, 1078.46 214.65, 1081.23 214.65 C 1084.00 214.65, 1086.77 219.56, 1089.54 219.56 C 1092.31 219.56, 1095.08 213.60, 1097.85 213.60 C 1100.62 213.60, 1103.38 213.89, 1106.15 213.89 C 1108.92 213.89, 1111.69 212.29, 1114.46 212.07 C 1117.23 211.85, 1120.00 212.03, 1122.77 211.51 C 1125.54 210.99, 1128.31 206.46, 1131.08 206.46 C 1133.85 206.46, 1136.62 216.22, 1139.38 217.24 C 1142.15 218.25, 1144.92 217.66, 1147.69 218.67 C 1150.46 219.69, 1153.23 225.85, 1156.00 229.43" fill="none" stroke="url(#wave-stroke)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#cyan-glow)"/>
+
+    <!-- Peak Week Starlight Marker -->
+    <circle cx="906.77" cy="189.00" r="5" fill="#A855F7" fill-opacity="0.28"/>
+    <circle cx="906.77" cy="189.00" r="2.3" fill="#F8FAFC" stroke="#38BDF8" stroke-width="0.9"/>
+
+    <!-- Animated Travelling Cyber Cyan Pulse along Actual Curve -->
+    <g class="smil-motion">
+      <circle r="6" fill="#00E5FF" fill-opacity="0.26"/>
+      <circle r="2.8" fill="#FFFFFF" stroke="#00E5FF" stroke-width="1.2" filter="url(#cyan-glow)"/>
+      <animateMotion path="M 724.00 232.71 C 726.77 233.04, 729.54 233.62, 732.31 233.70 C 735.08 233.79, 737.85 233.79, 740.62 233.79 C 743.38 233.79, 746.15 233.21, 748.92 232.95 C 751.69 232.69, 754.46 232.45, 757.23 232.23 C 760.00 232.01, 762.77 232.00, 765.54 231.63 C 768.31 231.26, 771.08 230.01, 773.85 230.01 C 776.62 230.01, 779.38 231.31, 782.15 231.86 C 784.92 232.42, 787.69 233.32, 790.46 233.32 C 793.23 233.32, 796.00 232.42, 798.77 231.86 C 801.54 231.31, 804.31 230.01, 807.08 230.01 C 809.85 230.01, 812.62 231.40, 815.38 231.40 C 818.15 231.40, 820.92 231.18, 823.69 231.14 C 826.46 231.09, 829.23 231.13, 832.00 230.69 C 834.77 230.25, 837.54 225.75, 840.31 224.00 C 843.08 222.24, 845.85 222.94, 848.62 220.15 C 851.38 217.36, 854.15 207.23, 856.92 207.23 C 859.69 207.23, 862.46 214.44, 865.23 214.44 C 868.00 214.44, 870.77 212.81, 873.54 211.77 C 876.31 210.74, 879.08 208.22, 881.85 208.22 C 884.62 208.22, 887.38 220.58, 890.15 220.58 C 892.92 220.58, 895.69 208.48, 898.46 203.22 C 901.23 197.95, 904.00 189.00, 906.77 189.00 C 909.54 189.00, 912.31 207.07, 915.08 211.60 C 917.85 216.14, 920.62 216.21, 923.38 216.21 C 926.15 216.21, 928.92 202.96, 931.69 202.96 C 934.46 202.96, 937.23 202.96, 940.00 204.40 C 942.77 205.85, 945.54 218.11, 948.31 221.81 C 951.08 225.52, 953.85 226.62, 956.62 226.62 C 959.38 226.62, 962.15 219.13, 964.92 219.13 C 967.69 219.13, 970.46 219.13, 973.23 220.49 C 976.00 221.85, 978.77 227.90, 981.54 227.90 C 984.31 227.90, 987.08 221.58, 989.85 221.58 C 992.62 221.58, 995.38 226.80, 998.15 228.20 C 1000.92 229.61, 1003.69 229.21, 1006.46 230.01 C 1009.23 230.80, 1012.00 232.39, 1014.77 232.97 C 1017.54 233.55, 1020.31 233.42, 1023.08 233.57 C 1025.85 233.72, 1028.62 233.88, 1031.38 233.88 C 1034.15 233.88, 1036.92 233.88, 1039.69 232.77 C 1042.46 231.67, 1045.23 229.31, 1048.00 227.26 C 1050.77 225.20, 1053.54 221.88, 1056.31 220.42 C 1059.08 218.96, 1061.85 218.63, 1064.62 218.51 C 1067.38 218.38, 1070.15 218.47, 1072.92 218.26 C 1075.69 218.04, 1078.46 214.65, 1081.23 214.65 C 1084.00 214.65, 1086.77 219.56, 1089.54 219.56 C 1092.31 219.56, 1095.08 213.60, 1097.85 213.60 C 1100.62 213.60, 1103.38 213.89, 1106.15 213.89 C 1108.92 213.89, 1111.69 212.29, 1114.46 212.07 C 1117.23 211.85, 1120.00 212.03, 1122.77 211.51 C 1125.54 210.99, 1128.31 206.46, 1131.08 206.46 C 1133.85 206.46, 1136.62 216.22, 1139.38 217.24 C 1142.15 218.25, 1144.92 217.66, 1147.69 218.67 C 1150.46 219.69, 1153.23 225.85, 1156.00 229.43" dur="10s" repeatCount="indefinite" calcMode="linear"/>
+    </g>
+  </g>
+</svg>

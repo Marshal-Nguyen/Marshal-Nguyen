@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="img" aria-labelledby="divider-title divider-desc">
+  <title id="divider-title">Cosmic Horizon Section Divider</title>
+  <desc id="divider-desc">Sleek glowing electric-violet to cyber-cyan cosmic horizon laser line with a centered 4-point star flare and smooth sweeping cyan energy pulse.</desc>
+
+  <defs>
+    <clipPath id="beam-clip">
+      <rect x="28" y="0" width="1144" height="24"/>
+    </clipPath>
+
+    <!-- Primary Violet-to-Cyan Horizon Line (userSpaceOnUse avoids 0-height line bbox issues) -->
+    <linearGradient id="cosmic-horizon" gradientUnits="userSpaceOnUse" x1="28" y1="12" x2="1172" y2="12">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0"/>
+      <stop offset="14%" stop-color="#8B5CF6" stop-opacity="0.52"/>
+      <stop offset="38%" stop-color="#A855F7" stop-opacity="0.78"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.96"/>
+      <stop offset="62%" stop-color="#A855F7" stop-opacity="0.78"/>
+      <stop offset="86%" stop-color="#6366F1" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Soft Cosmic Aura Backing Strip -->
+    <linearGradient id="horizon-aura" gradientUnits="userSpaceOnUse" x1="28" y1="12" x2="1172" y2="12">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#8B5CF6" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.34"/>
+      <stop offset="72%" stop-color="#8B5CF6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Animated Cyber Cyan Energy Pulse -->
+    <linearGradient id="cyan-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#A855F7" stop-opacity="0.62"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="1"/>
+      <stop offset="72%" stop-color="#38BDF8" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- 4-Point Star Flare Gradient -->
+    <linearGradient id="star-flare" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="48%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+
+    <!-- Center Star Halo -->
+    <radialGradient id="star-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.58"/>
+      <stop offset="48%" stop-color="#8B5CF6" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="cyan-glow" x="-40%" y="-200%" width="180%" height="500%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes laser-sweep {
+      0% { transform: translateX(-240px); opacity: 0; }
+      10% { opacity: 1; }
+      82% { opacity: 1; }
+      94% { transform: translateX(1240px); opacity: 0; }
+      100% { transform: translateX(1240px); opacity: 0; }
+    }
+    @keyframes flare-breathe {
+      0%, 100% { opacity: 0.48; transform: scale(0.92); }
+      50% { opacity: 0.94; transform: scale(1.16); }
+    }
+    @keyframes star-pulse {
+      0%, 100% { transform: scale(0.96); opacity: 0.92; }
+      50% { transform: scale(1.06); opacity: 1; }
+    }
+
+    .laser-packet {
+      animation: laser-sweep 6.8s ease-in-out infinite;
+    }
+    .flare-aura {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: flare-breathe 4.6s ease-in-out infinite;
+    }
+    .star-core {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: star-pulse 4.6s ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <!-- Soft Cosmic Glow Backing -->
+  <rect x="28" y="10.2" width="1144" height="3.6" rx="1.8" fill="url(#horizon-aura)"/>
+
+  <!-- Razor-Thin Violet-to-Cyan Horizon Laser Line -->
+  <rect x="28" y="11.4" width="1144" height="1.2" rx="0.6" fill="url(#cosmic-horizon)"/>
+
+  <!-- Subtle Flanking Precision Ticks & Satellite Stars -->
+  <line x1="560" y1="9.5" x2="560" y2="14.5" stroke="#8B5CF6" stroke-width="0.9" opacity="0.62"/>
+  <line x1="640" y1="9.5" x2="640" y2="14.5" stroke="#38BDF8" stroke-width="0.9" opacity="0.62"/>
+  <circle cx="578" cy="12" r="1.4" fill="#A855F7" opacity="0.86"/>
+  <circle cx="622" cy="12" r="1.4" fill="#38BDF8" opacity="0.86"/>
+
+  <!-- Animated Cyber Cyan Energy Pulse -->
+  <g clip-path="url(#beam-clip)">
+    <rect class="laser-packet" x="0" y="10.9" width="210" height="2.2" rx="1.1" fill="url(#cyan-beam)" filter="url(#cyan-glow)"/>
+  </g>
+
+  <!-- Centered 4-Point Cosmic Star Flare -->
+  <g transform="translate(600, 12)">
+    <circle class="flare-aura" cx="0" cy="0" r="11" fill="url(#star-halo)"/>
+    <path class="star-core" d="M 0 -9.5 C 0.9 -2.5, 2.5 -0.9, 9.5 0 C 2.5 0.9, 0.9 2.5, 0 9.5 C -0.9 2.5, -2.5 0.9, -9.5 0 C -2.5 -0.9, -0.9 -2.5, 0 -9.5 Z" fill="url(#star-flare)" filter="url(#cyan-glow)"/>
+    <circle cx="0" cy="0" r="1.7" fill="#FFFFFF"/>
+  </g>
+</svg>
